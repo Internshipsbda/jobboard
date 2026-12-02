@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-02",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -142,19 +142,18 @@
       "company": "ASU Bermuda Institute of Ocean Sciences",
       "field": "Science & environment",
       "location": "St. George's",
-      "season": "Summer 2027 · two sessions",
+      "season": "Summer 2027 · Session 1: 31 May – 23 July · Session 2: 12 July – 3 September",
       "status": "upcoming",
       "opens": null,
-      "deadline": null,
-      "dateNote": "Not yet confirmed for 2027. Last year's deadline was 1 April",
+      "deadline": "2027-04-01",
+      "dateNote": "2027 dates confirmed on BIOS's page; application deadline 1 April 2027. The page doesn't yet say whether applications are open",
       "eligibility": "Bermudians and PRC holders",
-      "paid": null,
-      "summary": "Ocean, climate and environmental research placements with a faculty mentor. Academic credit is possible through your university.",
+      "paid": true,
+      "summary": "Paid ocean, climate and environmental research placements (stipend plus lab costs) with a faculty mentor. Academic credit is possible through your university.",
       "url": "https://bios.asu.edu/education/bermuda-program",
       "source": "ASU BIOS",
       "added": "2026-10-23",
-      "domain": "asu.edu",
-      "expected": true
+      "domain": "asu.edu"
     },
     {
       "id": "bios-nsf-reu",
@@ -282,19 +281,18 @@
       "company": "Appleby",
       "field": "Law",
       "location": "Hamilton",
-      "season": "Summer 2027 · 8 weeks",
-      "status": "upcoming",
+      "season": "Summer 2027 · 8 weeks (AGS: 23 June – 20 August)",
+      "status": "open",
       "opens": null,
-      "deadline": null,
-      "dateNote": "Not yet confirmed for 2027. Appleby's page gives an annual 28 February closing date; the 2026 programme ran 17 June – 14 August",
+      "deadline": "2027-02-28",
+      "dateNote": "Applications open now for the 2027 programmes; closing date 28 February 2027. Apply through Appleby's website (Positions Available)",
       "eligibility": "Students interested in law, or corporate and fiduciary services",
       "paid": null,
       "summary": "Legal interns rotate departments every two weeks with a lawyer mentor; AGS interns rotate through corporate admin, compliance and onboarding.",
       "url": "https://www.applebyglobal.com/scholarships-bursaries-internships",
       "source": "Appleby",
       "added": "2026-10-23",
-      "domain": "applebyglobal.com",
-      "expected": true
+      "domain": "applebyglobal.com"
     },
     {
       "id": "gov-london-office",
