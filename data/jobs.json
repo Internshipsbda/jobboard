@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -285,11 +285,11 @@
       "status": "open",
       "opens": null,
       "deadline": "2027-02-28",
-      "dateNote": "Applications open now for the 2027 programmes; closing date 28 February 2027. Apply through Appleby's website (Positions Available)",
-      "eligibility": "Students interested in law, or corporate and fiduciary services",
+      "dateNote": "Both 2027 postings went live on Appleby's recruitment site on 1 December 2026: '2027 Summer Intern' (Job 1548, legal) and '2027 AGS Summer Internship' (Job 1549, fiduciary). Closing date 28 February 2027",
+      "eligibility": "Legal: current Bermuda law students. AGS: current Bermudian university students available 23 June – 20 August 2027",
       "paid": null,
       "summary": "Legal interns rotate departments every two weeks with a lawyer mentor; AGS interns rotate through corporate admin, compliance and onboarding.",
-      "url": "https://www.applebyglobal.com/scholarships-bursaries-internships",
+      "url": "https://appleby-recruitment.azurewebsites.net/",
       "source": "Appleby",
       "added": "2026-10-23",
       "domain": "applebyglobal.com"
