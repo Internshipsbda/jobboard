@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -8,13 +8,13 @@
       "field": "Law",
       "location": "Hamilton",
       "season": "Summer 2027",
-      "status": "upcoming",
+      "status": "open",
       "opens": null,
-      "deadline": null,
-      "dateNote": "Walkers says Summer 2027 applications open in November 2026. As of 19 November its Bermuda Legal Internship page still shows the 2026 round (final deadline 31 March 2026), so the 2027 opening date and deadline aren't known yet",
+      "deadline": "2027-03-31",
+      "dateNote": "Walkers' 2027 Summer Legal Internship posting (also covering the Jonathan Betts Legal Scholarship and bursaries) went up on 28 November 2026. Applications are reviewed on a rolling basis, with a final deadline of 31 March 2027. The internship runs for six weeks, 19 July to 27 August 2027. Questions go to HRBermuda@walkersglobal.com",
       "eligibility": "Law students",
       "paid": true,
-      "summary": "Walkers' annual programme gives students real exposure to legal practice in Bermuda. The firm also runs a pupillage programme.",
+      "summary": "Walkers' six-week summer programme in its Hamilton office gives law students hands-on exposure to legal practice in Bermuda. The same application also covers the firm's Jonathan Betts Legal Scholarship and bursaries. Walkers also runs a pupillage programme.",
       "url": "https://www.walkersglobal.com/en/Join-Us/Training-Programme/Bermuda-Legal-Internship",
       "source": "Walkers",
       "added": "2026-10-23",
