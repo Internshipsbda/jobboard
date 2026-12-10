@@ -820,6 +820,25 @@
       "source": "LinkedIn",
       "added": "2026-10-23",
       "domain": "hamiltongroup.com"
+    },
+    {
+      "id": "hsbc-bermuda-summer-2027",
+      "title": "Summer Internship Programme",
+      "company": "HSBC Bank Bermuda",
+      "field": "Banking & finance",
+      "location": "Hamilton",
+      "season": "Summer 2027",
+      "status": "open",
+      "opens": null,
+      "deadline": null,
+      "dateNote": "Applications are open now on HSBC's careers site. HSBC's posting doesn't give a closing date; a copy on a Bermuda job board says applications close in early January 2027, so apply soon",
+      "eligibility": "University or college students, ideally studying business, finance, mathematics or a related subject, with a strong academic record and Microsoft Office skills",
+      "paid": null,
+      "summary": "A summer placement at HSBC Bermuda where interns help plan, research and deliver a special project or company initiative, analyse data, prepare reports and suggest improvements, working with teams across the bank.",
+      "domain": "hsbc.bm",
+      "url": "https://portal.careers.hsbc.com/careers/job?domain=hsbc.com&pid=563774612661732&location=Bermuda&domain=hsbc.com&sort_by=relevance&job_index=1",
+      "source": "HSBC careers",
+      "added": "2026-12-09"
     }
   ]
 }
