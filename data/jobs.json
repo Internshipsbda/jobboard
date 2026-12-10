@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -830,8 +830,8 @@
       "season": "Summer 2027",
       "status": "open",
       "opens": null,
-      "deadline": null,
-      "dateNote": "Applications are open now on HSBC's careers site. HSBC's posting doesn't give a closing date; a copy on a Bermuda job board says applications close in early January 2027, so apply soon",
+      "deadline": "2027-01-09",
+      "dateNote": "Applications are open now on HSBC's careers site and close 9 January 2027",
       "eligibility": "University or college students, ideally studying business, finance, mathematics or a related subject, with a strong academic record and Microsoft Office skills",
       "paid": null,
       "summary": "A summer placement at HSBC Bermuda where interns help plan, research and deliver a special project or company initiative, analyse data, prepare reports and suggest improvements, working with teams across the bank.",
