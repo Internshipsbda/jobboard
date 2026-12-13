@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -839,6 +839,25 @@
       "url": "https://portal.careers.hsbc.com/careers/job?domain=hsbc.com&pid=563774612661732&location=Bermuda&domain=hsbc.com&sort_by=relevance&job_index=1",
       "source": "HSBC careers",
       "added": "2026-12-09"
+    },
+    {
+      "id": "allied-world-bermuda-summer-2027",
+      "title": "2027 Bermuda Summer Internship Program",
+      "company": "Allied World",
+      "field": "Insurance & reinsurance",
+      "location": "Bermuda",
+      "season": "Summer 2027",
+      "status": "open",
+      "opens": null,
+      "deadline": null,
+      "dateNote": "Posting is live on Allied World's careers site; it doesn't state a closing date or programme dates",
+      "eligibility": "Students (the posting doesn't list further requirements)",
+      "paid": null,
+      "summary": "A structured summer placement at the insurer and reinsurer, rotating through underwriting, operations, claims and actuarial work, with training, mentoring and time alongside experienced staff.",
+      "url": "https://awac.wd108.myworkdayjobs.com/en-US/AlliedWorld_Careers/job/Intern--Bermuda-General-Property_R-273",
+      "source": "Allied World careers",
+      "added": "2026-12-13",
+      "domain": "awac.com"
     }
   ]
 }
