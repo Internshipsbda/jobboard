@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -242,18 +242,17 @@
       "field": "Insurance & reinsurance",
       "location": "Hamilton",
       "season": "Summer 2027 · 10 weeks",
-      "status": "upcoming",
+      "status": "open",
       "opens": null,
       "deadline": null,
-      "dateNote": "Not yet confirmed for 2027. Each member firm sets its own deadline — for summer 2026 they ran from late January to April. The 2027 list isn't posted yet",
-      "eligibility": "Bermudian students",
+      "dateNote": "2027 list now posted. Each firm sets its own deadline: Talcott Re 14 Jan 2027, Legal & General Re 31 Jan, Gibraltar Re 26 Mar, BILTIR and Oceanview Re 31 Mar; some roles give no deadline. Most placements run about 10 weeks, June to August",
+      "eligibility": "University students; requirements vary by firm (some roles are for Bermudian students only, others ask for a minimum GPA)",
       "paid": true,
-      "summary": "BILTIR publishes a yearly list of summer placements at its member life insurers and reinsurers (for 2026: firms such as Hannover Re, Fortitude Re, Resolution Life, Sun Life and Catalina), mostly in actuarial, finance and policy roles. You apply to each firm directly.",
-      "url": "https://biltir.bm/2024-summer-intern-opportunities",
+      "summary": "BILTIR's yearly round-up of summer placements at long-term insurers and reinsurers in Bermuda. The 2027 list includes BILTIR's own policy and regulatory affairs intern plus actuarial, finance, risk and rotational roles at firms such as Talcott Re, Gibraltar Re, Global Atlantic, Oceanview Re, Legal & General Re and Wilton Re. You apply to each firm directly, using the link or contact given for each role.",
+      "url": "https://biltir.bm/2026-summer-intern-opportunities",
       "source": "BILTIR",
       "added": "2026-10-23",
-      "domain": "biltir.bm",
-      "expected": true
+      "domain": "biltir.bm"
     },
     {
       "id": "pwc-headstart",
