@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -399,15 +399,15 @@
       "field": "Health",
       "location": "Paget",
       "season": "Summer 2027",
-      "status": "upcoming",
+      "status": "open",
       "opens": null,
-      "deadline": null,
-      "dateNote": "Applications open on the last business day of December and close on the last business day of February each year",
-      "eligibility": "Bermudian students aged 18+ with a Bermuda social insurance number; healthcare-related studies preferred",
+      "deadline": "2027-01-31",
+      "dateNote": "BHB announced the Summer 2027 programme on 18 December 2026 (Bernews) and is taking applications now; the deadline is 31 January 2027. Apply online through BHB's careers pages. Programme dates and pay weren't stated in the announcement",
+      "eligibility": "Students aged 18+ with a Bermuda social insurance number and an interest in working at KEMH or Mid-Atlantic Wellness Institute; nursing, accounting and pharmacy are preferred fields, but other disciplines may be considered",
       "paid": true,
       "summary": "Summer work for Bermudian college and university students at King Edward VII Memorial Hospital and Mid-Atlantic Wellness Institute, in clinical areas and support departments such as finance, IT and pharmacy.",
       "url": "https://bermudahospitals.bm/student-services/summer-student-programme/",
-      "source": "Bermuda Hospitals Board",
+      "source": "Bermuda Hospitals Board / Bernews",
       "added": "2026-10-23",
       "domain": "bermudahospitals.bm"
     },
