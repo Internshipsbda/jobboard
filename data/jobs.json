@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -857,6 +857,44 @@
       "source": "Allied World careers",
       "added": "2026-12-13",
       "domain": "awac.com"
+    },
+    {
+      "id": "deloitte-deep-2027",
+      "title": "DEEP Summer Internship 2027 (Bermudian students)",
+      "company": "Deloitte Bermuda",
+      "field": "Accounting & audit",
+      "location": "Bermuda",
+      "season": "Summer 2027 · up to 10 weeks",
+      "status": "open",
+      "opens": null,
+      "deadline": null,
+      "dateNote": "2027 posting is live on Deloitte's own application portal with an Apply button; it doesn't give a closing date or exact programme dates",
+      "eligibility": "Bermudian or PRC-holding students who have finished at least one year at an accredited college or university (or start in September 2027); GPA of 3.2+ preferred, and an interest in accounting, actuarial or other business designations",
+      "paid": true,
+      "summary": "A paid summer with Deloitte's Bermuda office in audit and assurance, consulting, tax or IT, with some interns rotating into internal teams such as finance, marketing or HR. Interns work on real client deliverables and research, get a mentor from their service line, and receive online and in-person training.",
+      "url": "https://talentsourcing.deloitte.com/cbcapply/PipelineDetail/Bermuda-Deloitte-s-Exclusive-Experience-Program-DEEP-Summer-Internship-2027-Bermudian-students-only/264063",
+      "source": "Deloitte careers",
+      "added": "2026-12-20",
+      "domain": "deloitte.com"
+    },
+    {
+      "id": "deloitte-coop-2027-28",
+      "title": "Co-op Opportunities 2027/28 (Audit & Assurance)",
+      "company": "Deloitte Bermuda",
+      "field": "Accounting & audit",
+      "location": "Bermuda",
+      "season": "2027/28 · year-round, full or part time",
+      "status": "open",
+      "opens": null,
+      "deadline": null,
+      "dateNote": "Posting is live on Deloitte's own application portal; co-op terms run year-round and no closing date is given",
+      "eligibility": "Students enrolled in a registered co-op programme at an accredited college or university, with at least one year completed; GPA of 3.2+ preferred",
+      "paid": null,
+      "summary": "Co-op placements with Deloitte's Bermuda audit and assurance team: working on client engagements, analysing data, preparing work papers and researching industry rules, coached by a senior associate alongside interns from across Deloitte's Caribbean and Bermuda network.",
+      "url": "https://talentsourcing.deloitte.com/cbcapply/PipelineDetail/Bermuda-Co-op-Opportunities-2027-2028-Bermuda/264074",
+      "source": "Deloitte careers",
+      "added": "2026-12-20",
+      "domain": "deloitte.com"
     }
   ]
 }
