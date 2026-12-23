@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "jobs": [
     {
       "id": "walkers-legal-2027",
@@ -84,19 +84,18 @@
       "company": "Butterfield",
       "field": "Banking & finance",
       "location": "Hamilton",
-      "season": "Summer 2027 · June–August",
-      "status": "upcoming",
+      "season": "Summer 2027 · June–August (8–12 weeks)",
+      "status": "open",
       "opens": null,
-      "deadline": null,
-      "dateNote": "Not yet confirmed for 2027. Butterfield's 2026 round opened on 7 January and closed on 1 March",
-      "eligibility": "Eligible students — see Butterfield's careers page",
+      "deadline": "2027-02-26",
+      "dateNote": "Applications open now; Bermuda deadline 26 February 2027",
+      "eligibility": "Students enrolled in a full-time undergraduate degree",
       "paid": true,
-      "summary": "Paid hands-on experience in banking and financial services. Last year's applications opened in early January and closed 1 March.",
-      "url": "https://bernews.com/2026/01/butterfield-opens-2026-talent-programmes",
-      "source": "Bernews",
+      "summary": "A paid eight-to-twelve-week summer placement at Butterfield's Bermuda operation, combining structured training, project work and mentoring from staff. Apply online through Butterfield's careers portal before 26 February 2027.",
+      "url": "https://www.butterfieldgroup.com/careers/summer-internships",
+      "source": "Butterfield / The Royal Gazette",
       "added": "2026-10-23",
-      "domain": "butterfieldgroup.com",
-      "expected": true
+      "domain": "butterfieldgroup.com"
     },
     {
       "id": "bzs-stempel",
